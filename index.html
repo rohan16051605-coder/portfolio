@@ -201,6 +201,47 @@ a{color:inherit}
     </ul>
     <div class="foot"><div class="tags"><span class="pill">python</span><span class="pill">streamlit</span><span class="pill">gemini api</span><span class="pill">numpy</span></div><a class="go" href="https://pdfchatapp-hz9hwfwb2kjnuqsu5t43uk.streamlit.app/">try the app →</a></div>
   </article>
+
+  <article class="case wide">
+    <div class="shot"><svg viewBox="0 0 460 280" aria-label="Preview of the Spendr Android app: monthly spending, a budget bar and transactions read from UPI SMS">
+      <rect width="460" height="280" fill="#e1ded8"/>
+      <rect x="40" y="14" width="150" height="252" rx="18" fill="#1b1b1a"/>
+      <rect x="46" y="20" width="138" height="240" rx="13" fill="#0b0d10"/>
+      <g font-family="Inter,sans-serif">
+        <rect x="56" y="32" width="12" height="12" rx="3" fill="#3b6cf6"/><text x="73" y="42" fill="#fff" font-size="9" font-weight="700">Spendr</text>
+        <text x="56" y="62" fill="#8b8d98" font-size="7">Spent in December</text>
+        <text x="56" y="80" fill="#fff" font-size="16" font-weight="700">₹6,504</text>
+        <rect x="56" y="88" width="118" height="5" rx="2.5" fill="#2a2d33"/><rect x="56" y="88" width="74" height="5" rx="2.5" fill="#3b6cf6"/>
+        <text x="56" y="104" fill="#8b8d98" font-size="6.5">65% of ₹10,000 budget</text>
+        <g fill="#fff" font-size="7.5" font-weight="600"><text x="76" y="128">Zomato</text><text x="76" y="154">Rahul</text><text x="76" y="180">Blinkit</text><text x="76" y="206">Metro card</text></g>
+        <g fill="#8b8d98" font-size="6"><text x="76" y="136">Food · SMS</text><text x="76" y="162">Sent to people · SMS</text><text x="76" y="188">Groceries · SMS</text><text x="76" y="214">Travel · SMS</text></g>
+        <g fill="#fff" font-size="7.5" font-weight="600" text-anchor="end"><text x="174" y="131">−₹250</text><text x="174" y="157">−₹20</text><text x="174" y="183">−₹640</text><text x="174" y="209">−₹100</text></g>
+        <g><circle cx="64" cy="128" r="7" fill="#3b2414"/><circle cx="64" cy="154" r="7" fill="#24262c"/><circle cx="64" cy="180" r="7" fill="#13301e"/><circle cx="64" cy="206" r="7" fill="#132540"/></g>
+        <rect x="46" y="230" width="138" height="30" fill="#15171b"/><circle cx="115" cy="240" r="9" fill="#3b6cf6"/><text x="115" y="243.5" text-anchor="middle" fill="#fff" font-size="11">+</text>
+        <rect x="224" y="34" width="200" height="56" rx="10" fill="#fbfaf7"/>
+        <text x="236" y="52" fill="#77746e" font-size="8">Bank SMS</text>
+        <text x="236" y="66" fill="#1b1b1a" font-size="8.5">Sent Rs.250.00 from A/C *1234</text>
+        <text x="236" y="79" fill="#1b1b1a" font-size="8.5">to zomato@hdfcbank · UPI Ref …</text>
+        <path d="M324 96 L324 116" stroke="#536b95" stroke-width="2"/><path d="M318 110 L324 118 L330 110" fill="none" stroke="#536b95" stroke-width="2"/>
+        <rect x="224" y="124" width="200" height="60" rx="10" fill="#fbfaf7"/>
+        <g font-size="8.5"><text x="236" y="143" fill="#77746e">amount</text><text x="300" y="143" fill="#1b1b1a" font-weight="600">₹250 · debit</text><text x="236" y="158" fill="#77746e">merchant</text><text x="300" y="158" fill="#1b1b1a" font-weight="600">Zomato</text><text x="236" y="173" fill="#77746e">category</text><text x="300" y="173" fill="#1b1b1a" font-weight="600">Food &amp; dining</text></g>
+        <rect x="224" y="196" width="200" height="44" rx="10" fill="#536b95"/>
+        <text x="236" y="214" fill="#fff" font-size="8.5" font-weight="600">Unusual spend</text>
+        <text x="236" y="228" fill="#e5ebf5" font-size="8">₹1,850 at a café is 4× your usual</text>
+      </g>
+    </svg></div>
+    <div class="txt">
+      <div><h3>spendr</h3><p class="when">android app · data science · 2026</p></div>
+      <p>an android expense tracker that reads my bank's upi sms on the phone and records every payment by itself, with monthly budgets, spending charts and an insights tab. my family uses it day to day.</p>
+      <ul>
+        <li>a rule-based sms parser that keeps only real upi transactions and skips otps, offers, card receipts and promos</li>
+        <li>a naive bayes model learns categories from my own corrections, checked with 5-fold cross-validation against a baseline</li>
+        <li>flags unusual spends with a robust z-score (median and mad), finds subscriptions from regular payment gaps, and maps spending by weekday and hour</li>
+        <li>capacitor app with native java for reading sms, a supabase backend with row-level security, and signed apk builds from github actions</li>
+      </ul>
+      <div class="foot"><div class="tags"><span class="pill">javascript</span><span class="pill">java</span><span class="pill">capacitor</span><span class="pill">supabase</span><span class="pill">naive bayes</span></div><span class="when">private app · demo on request</span></div>
+    </div>
+  </article>
 </div>
 
 <style>
@@ -297,10 +338,10 @@ a{color:inherit}
 <script>
 {
 const skills=[
-  ["programming & databases",["python","sql","php","postgresql (supabase)"]],
-  ["machine learning & ai",["tensorflow","keras","cnns","rag","gemini api","aws bedrock"]],
+  ["programming & databases",["python","javascript","java (android)","sql","php","postgresql (supabase)"]],
+  ["machine learning & ai",["tensorflow","keras","cnns","naive bayes","anomaly detection","rag","gemini api","aws bedrock"]],
   ["data analysis & visualization",["excel","power bi","tableau","numpy","matplotlib"]],
-  ["deployment & tools",["streamlit","vercel","git & github"]],
+  ["deployment & tools",["streamlit","vercel","capacitor (android)","git & github","github actions"]],
   ["coursework",["dsa","dbms","operating systems","computer networks","ai","entrepreneurship"]]
 ];
 document.getElementById("skillList").innerHTML=skills.map(([a,b])=>`<div class="sk"><b>${a}</b><span>${b.map(t=>`<span class="pill">${t}</span>`).join("")}</span></div>`).join("");
@@ -308,7 +349,7 @@ document.getElementById("skillList").innerHTML=skills.map(([a,b])=>`<div class="
 const faq=[
   ["what tools do you use for analysis?","power bi and tableau for dashboards, excel and sql for preparing data, and python with numpy for anything heavier."],
   ["do you work on machine learning too?","yes. i trained a cnn in tensorflow for skin cancer detection, and built a rag app on the gemini api for chatting with pdfs."],
-  ["can you take a project all the way to production?","i deploy my own apps: streamlit for ml demos, and vercel with a supabase backend for ledgr."],
+  ["can you take a project all the way to production?","i deploy my own apps: streamlit for ml demos, vercel with a supabase backend for ledgr, and a signed android app for spendr."],
   ["where are you based?","vadodara, gujarat, india. i'm on ist (utc +5:30)."]
 ];
 document.getElementById("chat").innerHTML=faq.map(([q,a])=>`<p class="q">${q}</p><p class="a">${a}</p>`).join("");
